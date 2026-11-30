@@ -12,6 +12,6 @@ class UMCPTestSetObject : public UObject
 	GENERATED_BODY()
 
 public:
-	UPROPERTY(EditAnywhere)
+	UPROPERTY(EditAnywhere, Category = "Test")
 	TSet<FName> NameSet;
 };
