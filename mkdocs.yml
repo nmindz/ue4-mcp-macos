@@ -1,0 +1,16 @@
+site_name: UnrealMCP
+repo_url: https://github.com/nmindz/ue4-mcp-macos
+docs_dir: docs
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Platforms:
+      - Windows: platforms/windows.md
+      - macOS: platforms/macos.md
+  - MCP clients: mcp-clients.md
+  - Tools: tools.md
+  - Development: development.md
+  - Reference (Chinese):
+      - Blueprint and runtime tools: blueprint-runtime-tools.md
+      - Material editing: material-editing.md

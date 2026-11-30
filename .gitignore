@@ -51,3 +51,6 @@ opencode.jsonc
 *.uasset
 *.umap
 *.local.*
+
+# MkDocs output
+/site/
