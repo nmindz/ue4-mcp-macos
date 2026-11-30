@@ -502,10 +502,10 @@ namespace MCPGraphLayout
             }
             FlowRoots.Sort([](const UEdGraphNode& A, const UEdGraphNode& B) { return A.NodeGuid < B.NodeGuid; });
             float EntryY = FlowTop;
-            for (UEdGraphNode* Root : FlowRoots)
+            for (UEdGraphNode* EntryNode : FlowRoots)
             {
-                Walk(Root, 0, EntryY);
-                EntryY += FMath::Max(Sizes[Root].Y, 96.0f) + Gap;
+                Walk(EntryNode, 0, EntryY);
+                EntryY += FMath::Max(Sizes[EntryNode].Y, 96.0f) + Gap;
             }
             // 没有入口的环同样按稳定顺序兜底
             for (UEdGraphNode* Node : FlowExec)
